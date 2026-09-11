@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "32947767d1f63d91",
+            "id": "65e7ac6c6257b9d4",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2.2 py series.md",
+                "file": "1.4 is series.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "2.2 py series"
+              "title": "1.4 is series"
             }
           }
         ]
@@ -96,8 +96,8 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "2.2 py series.md",
-                "followCursor": false,
+                "file": "1.4 is series.md",
+                "followCursor": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -171,7 +171,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 283.1000061035156
+    "width": 311.0999755859375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -184,19 +184,25 @@
       "bases:Create new base": false
     }
   },
-  "active": "32947767d1f63d91",
+  "active": "65e7ac6c6257b9d4",
   "lastOpenFiles": [
+    "2.2 py series.md",
     "2.3 py series.md",
+    "1.4 is series.md",
+    "2.1 py series.md",
+    "1.3 is series.md",
+    "1.2 cc series.md",
     "3.1 sql series.md",
     "2.4 py series.md",
-    "1.2 cc series.md",
     "1.1 cc series.md",
-    "1.3 is series.md",
-    "2.1 py series.md",
-    "2.2 py series.md",
-    "extras/0.1 commands.md",
-    "extras/0.2 linux basics.md",
     "extras/0.3 excel basics.md",
+    "extras/0.2 linux basics.md",
+    "extras/0.1 commands.md",
+    "Pasted image 20260908081952.png",
+    "Pasted image 20260908082947.png",
+    "Pasted image 20260908082132.png",
+    "Pasted image 20260908082026.png",
+    "intro.md",
     "Pasted image 20260903190114.png",
     "05-screens.md",
     "resume references.md",
